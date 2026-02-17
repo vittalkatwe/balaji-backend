@@ -5,7 +5,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/balajiordersheet
     username: postgres
-    password: 8431465059
+    password: your-password
     driver-class-name: org.postgresql.Driver
 
   jpa:
@@ -17,8 +17,8 @@ spring:
     show-sql: true
 
   mail:
-    username: vittalkatwe@gmail.com
-    password: rwvo lxcv jljk ldwf
+    username: example@gmail.com
+    password: your-email-app-pass
     host: smtp.gmail.com
     port: 587
     properties:
