@@ -1,0 +1,43 @@
+spring:
+  application:
+    name: Balaji-Order-Sheet
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/balajiordersheet
+    username: postgres
+    password: 8431465059
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+
+  mail:
+    username: vittalkatwe@gmail.com
+    password: rwvo lxcv jljk ldwf
+    host: smtp.gmail.com
+    port: 587
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable:
+              true
+
+jwt:
+  expiration: 3600000
+  refresh:
+    expiration: 2592000000
+
+
+logging:
+  level:
+    root: INFO
+  in:
+    balajiordersheet:
+      DEBUG
